@@ -3,13 +3,26 @@
 <title>NYC Marketplace Demand Dashboard</title>
 <style>body{font-family:Arial,sans-serif;background:#F4F6FA;color:#1B2A4A;margin:24px}
 .card{background:#fff;border:1px solid #D8DEE9;border-radius:10px;padding:16px;margin:16px 0}
-img{max-width:100%}h1{margin-bottom:4px}.sub{color:#5A6579}</style></head>
+img{max-width:100%}h1{margin-bottom:4px}.sub{color:#5A6579}
+table{border-collapse:collapse}td,th{border:1px solid #D8DEE9;padding:6px 12px;text-align:left}</style></head>
 <body>
 <h1>NYC Marketplace Demand Dashboard</h1>
-<p class="sub">Yellow taxi trips, Jan-Feb 2024 | 5,778,167 trips | Avg daily trips 96,303 | Peak hour 18:00 | Forecast MAPE 8.58%</p>
+<p class="sub">Yellow taxi trips, Jan-Feb 2024 | 5,778,167 trips | Avg daily trips 96,303 | Peak hour 18:00 |
+Gradient boosting (weather + holidays): holdout MAPE 7.12%, backtest MAPE 8.67%</p>
 <div class="card"><img src="images/dashboard.png" alt="Demand dashboard"></div>
+<div class="card"><h2>Model comparison</h2><img src="images/model_comparison.png" alt="Backtest vs holdout MAPE by model">
+<table><tr><th>Model</th><th>Holdout MAPE</th><th>Backtest MAPE (4 x 7-day folds)</th></tr>
+<tr><td>Gradient boosting</td><td>7.12%</td><td>8.67%</td></tr>
+<tr><td>Ridge</td><td>10.78%</td><td>8.73%</td></tr>
+<tr><td>Seasonal naive</td><td>10.73%</td><td>8.98%</td></tr>
+<tr><td>7-day moving average</td><td>10.63%</td><td>11.38%</td></tr></table></div>
 <div class="card"><img src="images/forecast_daily.png" alt="Daily forecast"></div>
+<div class="card"><h2>Zone x hour forecast (top 10 zones)</h2>
+<p class="sub">Holdout WAPE 18.60% vs 20.99% seasonal naive | Peak hours 15:00-20:59 MAPE 17.21% |
+Top cell: Midtown Center 17:00, avg 455.7 predicted trips</p>
+<img src="images/zone_hour_heatmap.png" alt="Zone by hour predicted pickups heatmap"></div>
+<div class="card"><img src="images/feature_importance.png" alt="Permutation feature importance"></div>
 <div class="card"><img src="images/hourly_profile.png" alt="Hourly demand profile"></div>
 <div class="card"><img src="images/weekday_borough.png" alt="Weekday and borough demand"></div>
-<p class="sub">Personal portfolio project using public NYC TLC data. See README.md for methods and limitations.</p>
+<p class="sub">Personal portfolio project using public NYC TLC data and Open-Meteo weather. See README.md for methods and limitations.</p>
 </body></html>

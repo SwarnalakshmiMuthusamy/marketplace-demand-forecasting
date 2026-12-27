@@ -1,0 +1,392 @@
+{
+  "raw_rows": 5972150,
+  "clean_rows": 5778167,
+  "period": "2024-01-01 to 2024-02-29",
+  "avg_daily_trips": 96303,
+  "avg_daily_revenue_usd": 2624623,
+  "avg_fare_usd": 27.25,
+  "peak_hour": 18,
+  "peak_hour_avg_trips": 7073,
+  "quiet_hour": 4,
+  "peak_to_quiet_ratio": 13.7,
+  "best_dow": "Thursday",
+  "best_dow_avg_trips": 109908,
+  "weekday_avg_trips": 96699,
+  "weekend_avg_trips": 95214,
+  "borough_share_pct": {
+    "Manhattan": 90.1,
+    "Queens": 8.6,
+    "Brooklyn": 0.8,
+    "Unknown": 0.3,
+    "Bronx": 0.2,
+    "EWR": 0.0,
+    "Staten Island": 0.0
+  },
+  "top_pickup_zone": "Midtown Center",
+  "top_zone_trips": 283760,
+  "weather_source": "Open-Meteo archive API, NYC daily Jan-Feb 2024",
+  "holidays_modelled": [
+    "2024-01-01",
+    "2024-01-15",
+    "2024-02-19"
+  ],
+  "forecast_holdout_days": 14,
+  "holdout": {
+    "gradient_boosting": {
+      "MAE": 7067,
+      "RMSE": 9975,
+      "MAPE_pct": 7.12,
+      "WAPE_pct": 7.03
+    },
+    "ridge": {
+      "MAE": 10419,
+      "RMSE": 12009,
+      "MAPE_pct": 10.78,
+      "WAPE_pct": 10.37
+    },
+    "seasonal_naive": {
+      "MAE": 10557,
+      "RMSE": 12648,
+      "MAPE_pct": 10.73,
+      "WAPE_pct": 10.5
+    },
+    "moving_avg_7d": {
+      "MAE": 10395,
+      "RMSE": 13587,
+      "MAPE_pct": 10.63,
+      "WAPE_pct": 10.34
+    }
+  },
+  "ridge": {
+    "MAE": 10419,
+    "RMSE": 12009,
+    "MAPE_pct": 10.78,
+    "WAPE_pct": 10.37
+  },
+  "gradient_boosting": {
+    "MAE": 7067,
+    "RMSE": 9975,
+    "MAPE_pct": 7.12,
+    "WAPE_pct": 7.03
+  },
+  "seasonal_naive": {
+    "MAE": 10557,
+    "RMSE": 12648,
+    "MAPE_pct": 10.73,
+    "WAPE_pct": 10.5
+  },
+  "moving_avg_7d": {
+    "MAE": 10395,
+    "RMSE": 13587,
+    "MAPE_pct": 10.63,
+    "WAPE_pct": 10.34
+  },
+  "backtest_folds": [
+    {
+      "test_start": "2024-02-02",
+      "test_end": "2024-02-08",
+      "train_days": 18,
+      "gradient_boosting": {
+        "MAE": 4966,
+        "RMSE": 6013,
+        "MAPE_pct": 5.31,
+        "WAPE_pct": 5.03
+      },
+      "ridge": {
+        "MAE": 3118,
+        "RMSE": 4383,
+        "MAPE_pct": 3.01,
+        "WAPE_pct": 3.16
+      },
+      "seasonal_naive": {
+        "MAE": 1962,
+        "RMSE": 2591,
+        "MAPE_pct": 2.09,
+        "WAPE_pct": 1.99
+      },
+      "moving_avg_7d": {
+        "MAE": 8077,
+        "RMSE": 9407,
+        "MAPE_pct": 8.4,
+        "WAPE_pct": 8.18
+      }
+    },
+    {
+      "test_start": "2024-02-09",
+      "test_end": "2024-02-15",
+      "train_days": 25,
+      "gradient_boosting": {
+        "MAE": 10653,
+        "RMSE": 14954,
+        "MAPE_pct": 12.34,
+        "WAPE_pct": 10.64
+      },
+      "ridge": {
+        "MAE": 10821,
+        "RMSE": 11959,
+        "MAPE_pct": 11.26,
+        "WAPE_pct": 10.81
+      },
+      "seasonal_naive": {
+        "MAE": 10571,
+        "RMSE": 14635,
+        "MAPE_pct": 12.36,
+        "WAPE_pct": 10.56
+      },
+      "moving_avg_7d": {
+        "MAE": 14573,
+        "RMSE": 16877,
+        "MAPE_pct": 15.87,
+        "WAPE_pct": 14.55
+      }
+    },
+    {
+      "test_start": "2024-02-16",
+      "test_end": "2024-02-22",
+      "train_days": 32,
+      "gradient_boosting": {
+        "MAE": 7763,
+        "RMSE": 9545,
+        "MAPE_pct": 8.65,
+        "WAPE_pct": 8.07
+      },
+      "ridge": {
+        "MAE": 12632,
+        "RMSE": 13994,
+        "MAPE_pct": 13.76,
+        "WAPE_pct": 13.14
+      },
+      "seasonal_naive": {
+        "MAE": 11739,
+        "RMSE": 14228,
+        "MAPE_pct": 12.72,
+        "WAPE_pct": 12.21
+      },
+      "moving_avg_7d": {
+        "MAE": 8391,
+        "RMSE": 12258,
+        "MAPE_pct": 9.83,
+        "WAPE_pct": 8.73
+      }
+    },
+    {
+      "test_start": "2024-02-23",
+      "test_end": "2024-02-29",
+      "train_days": 39,
+      "gradient_boosting": {
+        "MAE": 9245,
+        "RMSE": 12500,
+        "MAPE_pct": 8.38,
+        "WAPE_pct": 8.82
+      },
+      "ridge": {
+        "MAE": 7656,
+        "RMSE": 12759,
+        "MAPE_pct": 6.9,
+        "WAPE_pct": 7.3
+      },
+      "seasonal_naive": {
+        "MAE": 9374,
+        "RMSE": 10840,
+        "MAPE_pct": 8.74,
+        "WAPE_pct": 8.94
+      },
+      "moving_avg_7d": {
+        "MAE": 12399,
+        "RMSE": 14797,
+        "MAPE_pct": 11.42,
+        "WAPE_pct": 11.83
+      }
+    }
+  ],
+  "backtest_average": {
+    "gradient_boosting": {
+      "MAE": 8157,
+      "MAPE_pct": 8.67,
+      "WAPE_pct": 8.14
+    },
+    "ridge": {
+      "MAE": 8557,
+      "MAPE_pct": 8.73,
+      "WAPE_pct": 8.6
+    },
+    "seasonal_naive": {
+      "MAE": 8412,
+      "MAPE_pct": 8.98,
+      "WAPE_pct": 8.43
+    },
+    "moving_avg_7d": {
+      "MAE": 10860,
+      "MAPE_pct": 11.38,
+      "WAPE_pct": 10.82
+    }
+  },
+  "best_model_by_backtest_mape": "gradient_boosting",
+  "permutation_importance_top10": [
+    {
+      "feature": "lag7",
+      "mae_increase": 6229
+    },
+    {
+      "feature": "lag14",
+      "mae_increase": 1279
+    },
+    {
+      "feature": "snowfall_cm",
+      "mae_increase": 844
+    },
+    {
+      "feature": "wind_max_kmh",
+      "mae_increase": 514
+    },
+    {
+      "feature": "temp_min_c",
+      "mae_increase": 310
+    },
+    {
+      "feature": "temp_mean_c",
+      "mae_increase": 187
+    },
+    {
+      "feature": "dow_num_3",
+      "mae_increase": 103
+    },
+    {
+      "feature": "roll7",
+      "mae_increase": 34
+    },
+    {
+      "feature": "temp_max_c",
+      "mae_increase": 23
+    },
+    {
+      "feature": "t",
+      "mae_increase": 0
+    }
+  ],
+  "zone_hour": {
+    "top10_zones": [
+      "Midtown Center",
+      "Upper East Side South",
+      "Upper East Side North",
+      "JFK Airport",
+      "Midtown East",
+      "Times Sq/Theatre District",
+      "Penn Station/Madison Sq West",
+      "Lincoln Square East",
+      "Upper West Side South",
+      "LaGuardia Airport"
+    ],
+    "holdout_rows": 3360,
+    "gradient_boosting": {
+      "MAE": 30,
+      "RMSE": 47,
+      "MAPE_pct": 32.66,
+      "WAPE_pct": 18.6
+    },
+    "seasonal_naive_lag7": {
+      "MAE": 33,
+      "RMSE": 52,
+      "MAPE_pct": 34.25,
+      "WAPE_pct": 20.99
+    },
+    "peak_hours_15_20": {
+      "MAE": 44,
+      "RMSE": 63,
+      "MAPE_pct": 17.21,
+      "WAPE_pct": 16.62
+    },
+    "top_supply_zone_hours": [
+      {
+        "Zone": "Midtown Center",
+        "hour": 17,
+        "avg_predicted_trips": 455.7,
+        "avg_actual_trips": 445.2
+      },
+      {
+        "Zone": "Midtown Center",
+        "hour": 18,
+        "avg_predicted_trips": 454.4,
+        "avg_actual_trips": 455.5
+      },
+      {
+        "Zone": "Midtown Center",
+        "hour": 16,
+        "avg_predicted_trips": 390.7,
+        "avg_actual_trips": 385.6
+      },
+      {
+        "Zone": "Upper East Side South",
+        "hour": 18,
+        "avg_predicted_trips": 380.4,
+        "avg_actual_trips": 365.3
+      },
+      {
+        "Zone": "Midtown Center",
+        "hour": 19,
+        "avg_predicted_trips": 376.2,
+        "avg_actual_trips": 385.9
+      },
+      {
+        "Zone": "Upper East Side South",
+        "hour": 17,
+        "avg_predicted_trips": 374.8,
+        "avg_actual_trips": 355.3
+      },
+      {
+        "Zone": "Upper East Side South",
+        "hour": 14,
+        "avg_predicted_trips": 366.3,
+        "avg_actual_trips": 341.7
+      },
+      {
+        "Zone": "Upper East Side South",
+        "hour": 16,
+        "avg_predicted_trips": 363.2,
+        "avg_actual_trips": 350.2
+      },
+      {
+        "Zone": "Upper East Side South",
+        "hour": 15,
+        "avg_predicted_trips": 354.1,
+        "avg_actual_trips": 349.6
+      },
+      {
+        "Zone": "Upper East Side North",
+        "hour": 18,
+        "avg_predicted_trips": 353.2,
+        "avg_actual_trips": 340.4
+      },
+      {
+        "Zone": "Upper East Side North",
+        "hour": 15,
+        "avg_predicted_trips": 352.6,
+        "avg_actual_trips": 362.9
+      },
+      {
+        "Zone": "Upper East Side North",
+        "hour": 17,
+        "avg_predicted_trips": 347.7,
+        "avg_actual_trips": 317.0
+      },
+      {
+        "Zone": "Midtown East",
+        "hour": 18,
+        "avg_predicted_trips": 346.0,
+        "avg_actual_trips": 328.2
+      },
+      {
+        "Zone": "Midtown Center",
+        "hour": 15,
+        "avg_predicted_trips": 343.8,
+        "avg_actual_trips": 347.5
+      },
+      {
+        "Zone": "Upper East Side South",
+        "hour": 13,
+        "avg_predicted_trips": 339.9,
+        "avg_actual_trips": 313.9
+      }
+    ]
+  }
+}
